@@ -149,4 +149,4 @@ jobs:
 ### 변경된 모듈 기준 테스트 수행시간
 
 - 변경 감지된 모듈의 갯수에 따라 상이하나 확실하게 깃헙 액션 처리 속도가 빨라졌습니다.
-<img width="300" src="https://github.com/user-attachments/assets/de9038ec-52c7-416e-ad79-8cf30c312912) />
+<img width="300" src="https://github.com/user-attachments/assets/de9038ec-52c7-416e-ad79-8cf30c312912" />
